@@ -19,3 +19,6 @@ ftp://ftp.ncdc.noaa.gov/pub/data/hourly_precip-3240/
 
 [README](ftp://ftp.ncdc.noaa.gov/pub/data/hourly_precip-3240/readme.txt)  
 [Documentation](ftp://ftp.ncdc.noaa.gov/pub/data/hourly_precip-3240/dsi3240.pdf)  
+
+### Station Metadata
+http://www.ncdc.noaa.gov/homr/
