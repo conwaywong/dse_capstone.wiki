@@ -14,8 +14,8 @@ ftp://ftp.ncdc.noaa.gov/pub/data/15min_precip-3260/
 ftp://ftp.ncdc.noaa.gov/pub/data/hourly_precip-3240/  
 * CA 1936-2011: ftp://ftp.ncdc.noaa.gov/pub/data/hourly_precip-3240/04/  
 * 2011: ftp://ftp.ncdc.noaa.gov/pub/data/hourly_precip-3240/by_month2011/  
-* 2012: ftp://ftp.ncdc.noaa.gov/pub/data/hourly_precip-3240/by_month2011/  
-* 2013: ftp://ftp.ncdc.noaa.gov/pub/data/hourly_precip-3240/by_month2011/  
+* 2012: ftp://ftp.ncdc.noaa.gov/pub/data/hourly_precip-3240/by_month2012/ 
+* 2013: ftp://ftp.ncdc.noaa.gov/pub/data/hourly_precip-3240/by_month2013/
 
 [README](ftp://ftp.ncdc.noaa.gov/pub/data/hourly_precip-3240/readme.txt)  
 [Documentation](ftp://ftp.ncdc.noaa.gov/pub/data/hourly_precip-3240/dsi3240.pdf)  
