@@ -22,6 +22,7 @@ ftp://ftp.ncdc.noaa.gov/pub/data/hourly_precip-3240/
 
 ### Station Metadata
 US station divisions: http://www.ncdc.noaa.gov/monitoring-references/maps/us-climate-divisions.php  
-http://www.ncdc.noaa.gov/homr/<br/>
+http://www.ncdc.noaa.gov/homr/  
 http://www.ncdc.noaa.gov/homr/reports
-* NWS COOP
+* [Station data metadata](http://www.ncdc.noaa.gov/homr/file/coop-stations.txt)
+* [Station data metadata description](ftp://ftp.ncdc.noaa.gov/pub/data/documentlibrary/tddoc/td9767b_20060328.pdf)
