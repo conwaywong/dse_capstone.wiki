@@ -15,6 +15,12 @@ ftp://ftp.ncdc.noaa.gov/pub/data/hourly_precip-3240/
 * CA 1936-2011: ftp://ftp.ncdc.noaa.gov/pub/data/hourly_precip-3240/04/  
 * 2011: ftp://ftp.ncdc.noaa.gov/pub/data/hourly_precip-3240/by_month2011/  
 * 2012: ftp://ftp.ncdc.noaa.gov/pub/data/hourly_precip-3240/by_month2012/ 
+
+### FIPS Lookup
+We may need to join weather station data with traffic station data. The main way to do this is via latitude/longitude.  Another method is via city/county FIPS code.  To assign FIPS to a weather station, we'll have to look it up via a web service:
+
+https://www.fcc.gov/developers/census-block-conversions-api
+
 * 2013: ftp://ftp.ncdc.noaa.gov/pub/data/hourly_precip-3240/by_month2013/
 
 [README](ftp://ftp.ncdc.noaa.gov/pub/data/hourly_precip-3240/readme.txt)  
