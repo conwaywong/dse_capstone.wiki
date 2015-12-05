@@ -1,6 +1,5 @@
-# DSE Capstone
-# Cohort 1
-# CalTrans Traffic Analysis
+## DSE Capstone
+### CalTrans Traffic Analysis
 
 Team Members:
 * Kevin Dyer - machine
