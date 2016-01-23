@@ -26,6 +26,11 @@ http://www.ncdc.noaa.gov/homr/
 http://www.ncdc.noaa.gov/homr/reports
 * MSHR, Standard Version (DSI-9767)
 
+### Example command to download data
+```sh
+wget --passive-ftp -r ftp://ftp.ncdc.noaa.gov/pub/data/15min_precip-3260/04/*
+```
+
 ### FIPS Lookup
 We may need to join weather station data with traffic station data. The main way to do this is via latitude/longitude.  Another method is via city/county FIPS code.  To assign FIPS to a weather station, we'll have to look it up via a web service:
 
