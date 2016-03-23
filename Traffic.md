@@ -1,10 +1,10 @@
 # PEMS Pivot Data
 
-PEMS 5-minute station conventional highway (CH) readings have been pivoted and converted to a Parquet file stored on S3. The parent bucket is found at `s3://dse-team2-2014`, and yearly 5-minute pivot files are stored in buckets with the naming convention `s3://dse-team2-2014/parquet/pivot_YYYY` where `YYYY` is between 2008 and 2015.
+PEMS 5-minute station conventional highway (CH) readings have been pivoted and converted to Parquet files stored on S3. The parent bucket is found at `s3://dse-team2-2014/parquet`, and yearly 5-minute pivot files are stored in buckets with the naming convention `s3://dse-team2-2014/parquet/pivot_YYYY` where `YYYY` is between 2008 and 2015.
 
 * For example, ```s3://dse-team2-2014/parquet/pivot_2010```
 
-The PEMS 5-minute station readings have been processed using Databricks, and each row represents the accumulation of 5-minute station readings for a particular station, for a single day.  Below is a description of the columns of the Parquet files.
+Each record represents the accumulation of 5-minute station readings for a particular station, for a single day.  Below is a description of the columns of the Parquet files.
 
 Column | Type | Description | Unit
 --- | --- | --- | ---
